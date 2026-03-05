@@ -1,0 +1,20 @@
+RAG
+1. Indexing Phase --> users provide data (e.g. uploading files)
+2. Retrieval Phase --> chatting with data
+
+** Both RAG phases consist of different code
+
+Indexing Phase
+- Chunk data into smaller chunks at, for example, a page level into smaller pieces of data. Split by paragraph.
+- Vector Embeddings using Embedding Model (EM)
+- give every chunk to the EM and create vector embeddings for a vector DB (e.g. Pinecone)
+
+Question: What is a Vector DB?
+
+Retrieval Phase
+- user provides a query to perform a task, etc.
+- convert query into vector embedding using EM
+Vector Similarity Search -- EM searches for chunks (of docs) only relevant to query
+
+LangChain: platform used as a tool for every step of the agent development lifecycle
+- convert docs to chunks, send to EM and then to DB 

@@ -1,0 +1,12 @@
+from dotenv import load_dotenv
+from .server import app
+import uvicorn
+
+load_dotenv()  # Load environment variables from .env file
+
+def main():
+    uvicorn.run(app,port=8000, host="0.0.0.0")
+
+main()
+# if __name__ == "__main__":
+#     main()
